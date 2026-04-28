@@ -8,8 +8,8 @@ A full-stack task manager built with **React** (Vite) on the frontend and **Node
 
 | Service  | URL |
 |----------|-----|
-| Frontend | _Deploy to Vercel — link here after deployment_ |
-| Backend  | _Deploy to Render — link here after deployment_ |
+| Frontend :https://task-manager-app-alpha-ivory.vercel.app
+| Backend  : https://task-manager-api-9ynv.onrender.com
 
 ---
 
@@ -62,8 +62,8 @@ task-manager/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/task-manager.git
-cd task-manager
+git clone https://github.com/sai-charan-g/task-manager-app.git
+cd task-manager-app
 ```
 
 ### 2. Start the Backend
