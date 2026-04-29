@@ -4,16 +4,16 @@ A full-stack task manager built with **React** (Vite) on the frontend and **Node
 
 ---
 
-## 🚀 Live Links
+##  Live Links
 
-| Service  | URL |
-|----------|-----|
+| Service  |
+
 | Frontend :https://task-manager-app-alpha-ivory.vercel.app
 | Backend  : https://task-manager-api-9ynv.onrender.com
 
 ---
 
-## ✨ Features
+##  Features
 
 - Add tasks via an input field
 - View all tasks fetched from the API on page load
@@ -24,7 +24,7 @@ A full-stack task manager built with **React** (Vite) on the frontend and **Node
 
 ---
 
-## 📁 Folder Structure
+##  Folder Structure
 
 ```
 task-manager/
@@ -53,7 +53,7 @@ task-manager/
 
 ---
 
-## 🛠 Running Locally
+##  Running Locally
 
 ### Prerequisites
 - Node.js ≥ 18
@@ -92,7 +92,7 @@ Visit [http://localhost:5173](http://localhost:5173) in your browser.
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 
 ### Backend → Render
 
@@ -136,7 +136,7 @@ All endpoints are on the Express server (default port `3001`):
 
 ---
 
-## 💡 Decisions & Assumptions
+##  Decisions & Assumptions
 
 - **In-memory storage**: Tasks are stored in a plain JS array on the server. Restarting the server resets tasks — this is intentional per the spec.
 - **`useTasks` hook**: All fetch logic is isolated in a single custom hook to keep components clean and the data flow obvious.
