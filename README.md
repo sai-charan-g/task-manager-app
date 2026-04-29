@@ -5,11 +5,11 @@ A full-stack task manager built with **React** (Vite) on the frontend and **Node
 ---
 
 ##  Live Links
+   
 
-| Service  |
-
-| Frontend :https://task-manager-app-alpha-ivory.vercel.app
-| Backend  : https://task-manager-api-9ynv.onrender.com
+ Frontend :https://task-manager-app-alpha-ivory.vercel.app
+ 
+ Backend  : https://task-manager-api-9ynv.onrender.com
 
 ---
 
